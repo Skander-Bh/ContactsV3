@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts V3</string>
+
+    <string name="titre_liste">Contacts</string>
+    <string name="titre_detail">Fiche du contact</string>
+    <string name="titre_carte">Carte</string>
+
+    <string name="recherche_hint">Rechercher (nom, prénom, téléphone…)</string>
+    <string name="aucun_resultat">Aucun contact ne correspond à votre recherche.</string>
+
+    <string name="hint_nom">Nom *</string>
+    <string name="hint_prenom">Prénom *</string>
+    <string name="hint_telephone">Téléphone *</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_latitude">Latitude (−90 à 90)</string>
+    <string name="hint_longitude">Longitude (−180 à 180)</string>
+
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_email">Envoyer un e-mail</string>
+    <string name="btn_galerie">Galerie</string>
+    <string name="btn_camera">Caméra</string>
+    <string name="btn_carte">Voir sur la carte</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+
+    <string name="photo_desc">Photo du contact</string>
+
+    <string name="err_obligatoire">Ce champ est obligatoire.</string>
+    <string name="err_email">Adresse e-mail invalide.</string>
+    <string name="err_lat_nombre">La latitude doit être un nombre (ex. 33.8076).</string>
+    <string name="err_lon_nombre">La longitude doit être un nombre (ex. 10.8451).</string>
+    <string name="err_lat_plage">La latitude doit être comprise entre −90 et 90.</string>
+    <string name="err_lon_plage">La longitude doit être comprise entre −180 et 180.</string>
+    <string name="err_coord_incompletes">Renseignez la latitude ET la longitude, ou laissez les deux vides.</string>
+
+    <string name="msg_enregistre">Contact enregistré.</string>
+    <string name="msg_numero_absent">Aucun numéro de téléphone à appeler.</string>
+    <string name="msg_email_absent">Aucune adresse e-mail renseignée.</string>
+    <string name="msg_pas_composeur">Aucune application d\'appel disponible sur cet appareil.</string>
+    <string name="msg_pas_messagerie">Aucune application de messagerie disponible.</string>
+    <string name="msg_pas_galerie">Aucune application de galerie disponible.</string>
+    <string name="msg_pas_camera">Aucune application photo disponible.</string>
+    <string name="msg_galerie_annulee">Aucune image sélectionnée.</string>
+    <string name="msg_camera_annulee">Prise de photo annulée.</string>
+    <string name="msg_photo_erreur">Impossible de charger cette image.</string>
+    <string name="msg_contact_introuvable">Contact introuvable.</string>
+    <string name="msg_carte_sans_coord">Aucune position GPS n\'est définie pour ce contact.</string>
+    <string name="msg_carte_invalide">Les coordonnées de ce contact sont invalides.</string>
+    <string name="msg_carte_cle">Si la carte reste grise, vérifiez la clé Google Maps (voir README).</string>
+    <string name="coords_non_definies">Position non définie</string>
+</resources>
